@@ -215,6 +215,19 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
 .media.media-logo { background: var(--bg); padding: 16px; }
 .media-logo svg { width: 100%; height: auto; display: block; }
 .brand-tech { font-weight: 400; color: var(--violet); margin-left: 3px; }
+/* Privacy policy */
+.policy { display: grid; gap: 36px; max-width: 72ch; }
+.policy-meta { display: flex; flex-wrap: wrap; gap: 8px 32px; padding-bottom: 24px; border-bottom: 1px solid var(--line); font-size: 0.9375rem; }
+.policy-meta span { color: var(--muted); }
+.policy-meta strong { font-weight: 600; color: var(--fg); margin-left: 6px; }
+.policy section { display: grid; gap: 12px; }
+.policy h2 { font-size: 1.25rem; }
+.policy p, .policy li { color: var(--muted); }
+.policy ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.policy li { padding-left: 20px; position: relative; }
+.policy li::before { content: ""; position: absolute; left: 0; top: .75em; width: 10px; height: 2px; background: var(--grad); }
+.policy li strong { color: var(--fg); font-weight: 600; }
+.policy a { color: var(--violet); }
 /* Product rows */
 .product-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .product-row { display: grid; grid-template-columns: 72px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 20px 0; border-bottom: 1px solid var(--line); }
@@ -383,6 +396,62 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
       </div>
     </section>
   </div>
+  <!-- PRIVACY -->
+  <div data-page="privacy" hidden>
+    <section class="page-head">
+      <div class="wrap">
+        <span class="eyebrow">Legal</span>
+        <h1>Privacy Policy</h1>
+        <p class="lead">Effective Date: October 12, 2026</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="policy">
+          <div class="policy-meta"><span>Company Name:<strong>DevCP LLC</strong></span><span>App Name:<strong>CPR Tutor</strong></span></div>
+          <p>BaaghaTech, operated by DevCP LLC (&ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;), respects your privacy. This Privacy Policy explains how our mobile application CPR Tutor handles information when you download, install, and use it.</p>
+
+          <section>
+            <h2>1. Information Collection and Use</h2>
+            <p>We are committed to protecting your privacy. CPR Tutor is designed as a standalone educational study tool and does not collect, store, transmit, or share any personal data, user analytics, or device identifiers.</p>
+            <ul>
+              <li><strong>No Personal Data Collected:</strong> We do not require you to create an account, log in, or provide personal details (such as your name, email address, phone number, or location) to use the app.</li>
+              <li><strong>No Health or Usage Tracking:</strong> We do not track how you interact with the study materials, nor do we collect any health, medical, or diagnostic information.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>2. Third-Party Services and Analytics</h2>
+            <p>Because our app is purely educational and static in nature:</p>
+            <ul>
+              <li>We do not utilize third-party analytics SDKs, tracking pixels, or advertising networks.</li>
+              <li>No data is transmitted to third-party servers or external databases.</li>
+            </ul>
+          </section>
+
+          <section>
+            <h2>3. Children's Privacy</h2>
+            <p>Our app is designed for general educational use. Because we do not collect any personal information from any user&mdash;including children under the age of 13&mdash;our application complies fully with the Children's Online Privacy Protection Act (COPPA) and equivalent global standards.</p>
+          </section>
+
+          <section>
+            <h2>4. Changes to This Privacy Policy</h2>
+            <p>We may update our Privacy Policy from time to time. Any changes will be posted on this page with an updated &ldquo;Effective Date.&rdquo; You are advised to review this Privacy Policy periodically for any changes.</p>
+          </section>
+
+          <section>
+            <h2>5. Contact Us</h2>
+            <p>If you have any questions or concerns about this Privacy Policy or our privacy practices, please contact us at:</p>
+            <ul>
+              <li><strong>Email:</strong> cpp@baaghatech.com</li>
+              <li><strong>Website:</strong> <a href="https://baaghatech.com" target="_blank" rel="noopener">https://baaghatech.com</a></li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    </section>
+  </div>
 </main>
 
 <footer>
@@ -399,7 +468,7 @@ footer::before { content: ""; position: absolute; top: 0; left: 0; right: 0; hei
         <p class="muted" style="font-size:.9375rem">Useful apps and software, built in good will.</p>
       </div>
       <nav aria-label="Footer">
-        <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a href="#home">Home</a><a href="#products">Products</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a>
       </nav>
     </div>
     <div class="legal"><span>© 2026 BaaghaTech, operated by DevCP LLC. All rights reserved.</span></div>
